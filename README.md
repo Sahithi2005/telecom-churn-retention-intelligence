@@ -34,3 +34,6 @@ python -m unittest discover -s tests -v
 ## Data
 `data/WA_Fn-UseC_-Telco-Customer-Churn.csv` - IBM sample Telco churn dataset as distributed on Kaggle. Check the
 dataset's licence/terms on Kaggle before redistributing it publicly.
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
